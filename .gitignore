@@ -1,0 +1,15 @@
+.venv/
+.env
+.DS_Store
+__pycache__/
+
+/how-to-track-your-submission/
+/train_learn/
+/data/
+
+test_loader.py
+*.log
+*.csv
+*.txt
+*.pdf
+!requirements.txt
